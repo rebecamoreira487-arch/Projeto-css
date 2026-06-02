@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Componentes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2 class="card-title">Título do Card</h2>
+        <p class="card-description">
+            Este card possui um gradiente suave e responde ao mouse.
+        </p>
+
+        <button class="button" onclick="mostrarMensagem()">
+            Clique Aqui
+        </button>
+
+        <p id="mensagem"></p>
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").textContent =
+                "você clicou no botão👻👻!";
+        }
+    </script>
+
+</body>
+</html>
